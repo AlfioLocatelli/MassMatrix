@@ -4,6 +4,17 @@
 
 It provides real-time static vertical wheel load ($F_z$) measurements, cross-weight percentages, front/rear and left/right weight distribution, and Center of Gravity (CoG) calculations without the clutter of paddock cabling.
 
+## Sender firmware (PlatformIO)
+
+Each `ESP32_LTES_Sender_HCP1` through `ESP32_LTES_Sender_HCP4` folder is an independent PlatformIO project. Open a sender folder in VS Code or build/upload it from the repository root:
+
+```powershell
+pio run -d ESP32_LTES_Sender_HCP1
+pio run -t upload -d ESP32_LTES_Sender_HCP1
+```
+
+Replace `HCP1` with `HCP2`, `HCP3`, or `HCP4` to work with another sender. The projects target a generic ESP32 Dev Module (`esp32dev`); HCP1 uses the HX711 library from `C:\Users\mozar\Documents\Arduino\libraries`. HCP2-HCP4 retain their original ESP-NOW test payload (`id`, `x`, `y`), which does not match the receiver's load-cell packet format.
+
 ---
 
 ## System Architecture
