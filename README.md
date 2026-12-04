@@ -1,8 +1,8 @@
-# Fz-Lab — Wireless Motorsport Corner Weight System
+# MassMatrix — Wireless Motorsport Corner Weight System
 
-**Fz-Lab** is a custom, fully wireless 4-corner scale and vehicle setup system designed for motorsport applications (Formula, GT, Endurance/WEC). 
+**MassMatrix** is a custom, fully wireless 4-corner scale and vehicle setup system designed for motorsport applications (Formula, GT, Endurance/WEC). 
 
-Built completely from scratch—both hardware and firmware—it provides real-time vertical wheel load ($F_z$) measurements, cross-weight percentages, front/rear and left/right weight distribution, and Center of Gravity (CoG) calculations without the clutter of paddock cabling.
+It provides real-time static vertical wheel load ($F_z$) measurements, cross-weight percentages, front/rear and left/right weight distribution, and Center of Gravity (CoG) calculations without the clutter of paddock cabling.
 
 ---
 
